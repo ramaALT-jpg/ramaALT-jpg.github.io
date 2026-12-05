@@ -1,0 +1,49 @@
+---
+title: "YOUR NAME"
+description: |
+  Welcome to the website. I hope you enjoy it! This is an example for PSY150 class. 
+site: distill::distill_website
+---
+title: "YOUR NAME"
+description: |
+  A personal website by a student at Santa Barbara City College.
+site: distill::distill_website
+---
+
+## Welcome
+
+Hi! My name is Rama Altayyeb. I am a student at Santa Barbara City College.
+I am interested in Psychology.
+
+## A question I care about
+
+Does listening to music while studying influence students' academic performance, concentration, and motivation? I find this topic interesting because many college students listen to music while studying, but it may affect everyone differently. 
+
+## Something I have learned with data
+
+This class gave me the opportunity to learn about how to code with R. 
+
+[See my work on GitHub](https://github.com/ramaALT-jpg)
+
+```{r, echo=FALSE}
+
+hist(
+  mtcars$mpg,
+  main = "Miles per gallon in the mtcars data",
+  xlab = "Miles per gallon",
+  col = "#7FC8C2",
+  border = "white"
+)
+```
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+
+# Learn more about creating websites with Distill at:
+# https://rstudio.github.io/distill/website.html
+
+# Learn more about publishing to GitHub Pages at:
+# https://rstudio.github.io/distill/publish_website.html#github-pages
+
+```
+
