@@ -2,11 +2,11 @@
   "articles": [
     {
       "path": "about.html",
-      "title": "About this site",
-      "description": "Some additional details about the website",
+      "title": "Rama Altayyeb - Does listening to music while studying influence students' academic performance, concentration, and motivation?",
+      "description": "Welcome to the website. I hope you enjoy it! This is an example for PSY150 class. \n",
       "author": [],
-      "contents": "\n\n\n\n",
-      "last_modified": "2026-12-05T07:51:05+00:00"
+      "contents": "\ntitle: “Rama Altayyeb”\ndescription: |\nA personal website by a student at Santa Barbara City College.\nsite: distill::distill_website\n—\nWelcome\nHi! My name is Rama Altayyeb. I am a student at Santa Barbara City College.\nI am interested in Psychology.\nA question I care about\nDoes listening to music while studying influence students’ academic performance, concentration, and motivation? I find this topic interesting because many college students listen to music while studying, but it may affect everyone differently.\nSomething I have learned with data\nThis class gave me the opportunity to learn about how to code with R.\nSee my work on GitHub\n\n\n\n\n\n\n",
+      "last_modified": "2026-12-05T10:02:58+00:00"
     },
     {
       "path": "index.html",
@@ -14,8 +14,8 @@
       "description": "Welcome to the website. I hope you enjoy it! This is an example for PSY150 class. \n",
       "author": [],
       "contents": "\ntitle: “YOUR NAME”\ndescription: |\nA personal website by a student at Santa Barbara City College.\nsite: distill::distill_website\n—\nWelcome\nHi! My name is Rama Altayyeb. I am a student at Santa Barbara City College.\nI am interested in Psychology.\nA question I care about\nDoes listening to music while studying influence students’ academic performance, concentration, and motivation? I find this topic interesting because many college students listen to music while studying, but it may affect everyone differently.\nSomething I have learned with data\nThis class gave me the opportunity to learn about how to code with R.\nSee my work on GitHub\n\n\n\n\n\n\n",
-      "last_modified": "2026-12-05T07:51:06+00:00"
+      "last_modified": "2026-12-05T10:02:59+00:00"
     }
   ],
-  "collections": []
+  "collections": ["posts/posts.json"]
 }

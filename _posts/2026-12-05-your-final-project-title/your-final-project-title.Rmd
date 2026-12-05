@@ -1,13 +1,11 @@
 ---
-title: "Does listening to music while studying influence students' academic performance, concentration, and motivation?" 
+title: "Does listening to music while studying influence students' academic performance, concentration, and motivation?"
 description: |
-  Welcome to the website. I hope you enjoy it! This is an example for PSY150 class. 
-distill::distill_website
----
-title: "Rama Altayyeb"
-description: |
-  A personal website by a student at Santa Barbara City College.
-site: distill::distill_website
+  Exploring the relationship between music and academic performance among students.
+author:
+  - name: Rama Altayyeb
+date: "2026-12-05"
+output: distill::distill_article
 ---
 
 ## Welcome
